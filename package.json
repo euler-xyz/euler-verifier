@@ -16,13 +16,13 @@
     "add-entries": "tsx src/add-entries.ts"
   },
   "dependencies": {
-    "viem": "^2.57.4"
+    "viem": "^2.58.13"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
-    "tsx": "^4.23.15",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.0",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.1.0"
 }
